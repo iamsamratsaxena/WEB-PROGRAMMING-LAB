@@ -16,9 +16,8 @@
 <body>
     <h1 style="text-align:center"><b>Student Registration Form</b></h1>
     <div class="box">
-    <span style="display: 5px;">Personal Details</span>
     <form>
-        <label>Name: </label>
+        <label>Full Name: </label>
         <input type="text" placeholder="Enter your full name"><br>
         <br>
 
@@ -32,12 +31,13 @@
 
         <label>Gender: </label>
         <input type="radio">Male</input>
-        <input type="radio">Female</input><br>
+        <input type="radio">Female</input>
+        <input type="radio">Other</input><br>
         <br>
 
         <label>Course: </label>
         <select required>
-            <option>Select Course</option>
+            <option>--Select Course--</option>
             <option>BTech</option>
             <option>BCA</option>
             <option>BBA</option>
@@ -49,8 +49,8 @@
         <label>Contact No: </label>
         <input type="number" placeholder="Enter phone number"></input><br>
         <br>
-        <label>Address: </label>
-        <input type="text" placeholder="Enter your address"></input><br>
+        <label>Address: </label><br>
+        <textarea placeholder="Enter your address"></textarea><br>
         <br>
         <button>Register</button> 
         <button>Clear</button>       
